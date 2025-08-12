@@ -1,0 +1,54 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
+dist/
+build/
+*.tsbuildinfo
+
+# Database and backups
+data/*.db
+data/*.db-wal
+data/*.db-shm
+backups/*.db
+backups/*.sqlite
+backups/*.sql
+
+# Secrets - NEVER commit these
+secrets/*
+!secrets/.gitkeep
+.env
+.env.local
+.env.production
+*.key
+*.pem
+*.crt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+CLAUDE.local.md
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Testing
+coverage/
+.nyc_output/
+
+# Misc
+.cache/
+.parcel-cache/
+.temp/
+tmp/
