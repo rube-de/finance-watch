@@ -18,7 +18,7 @@
 - **Framework:** React 19
 - **Build:** Vite
 - **Language:** TypeScript (strict mode)
-- **Styling:** Tailwind CSS + PostCSS; optional component primitives (Headless UI/Radix if needed)
+- **Styling:** Tailwind CSS; optional component primitives (Headless UI/Radix if needed)
 - **Routing:** React Router
 - **Data fetching/state:** TanStack Query for server state; minimal local state with React context/Zustand when needed
 - **Forms & validation:** Zod + `@hookform/resolvers` + React Hook Form
